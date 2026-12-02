@@ -99,7 +99,11 @@ To build a career as a Full Stack Developer and AI Engineer, designing scalable,
 </p>
 
  <p align="center" dir="auto">
-  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/17b1bf7c151bb32a86e6e90f8e6b419a5bc9c066754471dc528bd56c42d90422/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e74266865696768743d36302673656374696f6e3d666f6f746572"><img src="https://camo.githubusercontent.com/17b1bf7c151bb32a86e6e90f8e6b419a5bc9c066754471dc528bd56c42d90422/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e74266865696768743d36302673656374696f6e3d666f6f746572" data-canonical-src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=60&amp;section=footer" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/17b1bf7c151bb32a86e6e90f8e6b419a5bc9c066754471dc528bd56c42d90422/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e74266865696768743d36302673656374696f6e3d666f6f746572"><img
+  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"
+  width="100%"
+  alt="Footer"
+/></a>
 </p>
 <!--NEW>
 
